@@ -554,6 +554,113 @@ public final class ModArmorMaterials {
 					3.0F,
 					0.1F));
 
+	// ============================================================
+	//  锁链加衬系列（第四次更新）
+	//
+	//  在锁链盔甲里再加一层羊毛内衬。数值与对应的内衬甲完全一致：
+	//  锁链加衬 = 铁制内衬、（金 / 钻石 / 合金）锁链加衬 = 金 / 钻石 / 合金内衬。
+	//  区别只在获取途径与外观 —— 用锁链甲当基底，比直接用原版盔甲便宜。
+	// ============================================================
+
+	/**
+	 * 锁链加衬盔甲材料：数值与 {@link #IRON_LINING} 完全相同。
+	 *
+	 * <ul>
+	 *   <li>护甲值 3/7/6/3，附魔亲和度 9，韧性 2.0，击退抗性 0.0；</li>
+	 *   <li>耐久倍率 18（与铁制内衬一致，逐件 198/288/270/234）；</li>
+	 *   <li>修复材料铁锭，铁甲音效。</li>
+	 * </ul>
+	 */
+	public static final DeferredHolder<ArmorMaterial, ArmorMaterial> CHAIN_LINED = ARMOR_MATERIALS.register(
+			"chain_lined",
+			() -> new ArmorMaterial(
+					Map.of(
+							ArmorItem.Type.HELMET, 3,
+							ArmorItem.Type.CHESTPLATE, 6,
+							ArmorItem.Type.LEGGINGS, 5,
+							ArmorItem.Type.BOOTS, 2),
+					12,
+					SoundEvents.ARMOR_EQUIP_IRON,
+					() -> Ingredient.of(Items.IRON_INGOT),
+					List.of(new ArmorMaterial.Layer(
+							ResourceLocation.fromNamespaceAndPath(ArmorAddon.MOD_ID, "chain_lined"), "", false)),
+					2.0F,
+					0.0F));
+
+	/**
+	 * 金锁链加衬盔甲材料：数值与 {@link #GOLD_LINING} 完全相同。
+	 *
+	 * <ul>
+	 *   <li>护甲值 3/6/4/2，附魔亲和度 25，韧性 2.0，击退抗性 0.0；</li>
+	 *   <li>耐久 92/134/126/109；</li>
+	 *   <li>与金制内衬一样让猪灵保持中立。</li>
+	 * </ul>
+	 */
+	public static final DeferredHolder<ArmorMaterial, ArmorMaterial> GOLD_CHAIN_LINED = ARMOR_MATERIALS.register(
+			"gold_chain_lined",
+			() -> new ArmorMaterial(
+					Map.of(
+							ArmorItem.Type.HELMET, 3,
+							ArmorItem.Type.CHESTPLATE, 5,
+							ArmorItem.Type.LEGGINGS, 4,
+							ArmorItem.Type.BOOTS, 2),
+					30,
+					SoundEvents.ARMOR_EQUIP_GOLD,
+					() -> Ingredient.of(Items.GOLD_INGOT),
+					List.of(new ArmorMaterial.Layer(
+							ResourceLocation.fromNamespaceAndPath(ArmorAddon.MOD_ID, "gold_chain_lined"), "", false)),
+					2.0F,
+					0.0F));
+
+	/**
+	 * 钻石锁链加衬盔甲材料：数值与 {@link #DIAMOND_LINING} 完全相同。
+	 *
+	 * <ul>
+	 *   <li>护甲值 4/9/7/4，附魔亲和度 10，韧性 4.0，击退抗性 0.0；</li>
+	 *   <li>耐久 435/633/594/514。</li>
+	 * </ul>
+	 */
+	public static final DeferredHolder<ArmorMaterial, ArmorMaterial> DIAMOND_CHAIN_LINED = ARMOR_MATERIALS.register(
+			"diamond_chain_lined",
+			() -> new ArmorMaterial(
+					Map.of(
+							ArmorItem.Type.HELMET, 4,
+							ArmorItem.Type.CHESTPLATE, 8,
+							ArmorItem.Type.LEGGINGS, 6,
+							ArmorItem.Type.BOOTS, 4),
+					15,
+					SoundEvents.ARMOR_EQUIP_DIAMOND,
+					() -> Ingredient.of(Items.DIAMOND),
+					List.of(new ArmorMaterial.Layer(
+							ResourceLocation.fromNamespaceAndPath(ArmorAddon.MOD_ID, "diamond_chain_lined"), "", false)),
+					4.0F,
+					0.0F));
+
+	/**
+	 * 合金锁链加衬盔甲材料：数值与 {@link #ALLOY_LINING} 完全相同。
+	 *
+	 * <ul>
+	 *   <li>护甲值 4/9/7/4，附魔亲和度 15，韧性 5.0，击退抗性 0.1；</li>
+	 *   <li>耐久 488/710/666/577；</li>
+	 *   <li>与合金内衬一样让猪灵保持中立并带抗火。</li>
+	 * </ul>
+	 */
+	public static final DeferredHolder<ArmorMaterial, ArmorMaterial> ALLOY_CHAIN_LINED = ARMOR_MATERIALS.register(
+			"alloy_chain_lined",
+			() -> new ArmorMaterial(
+					Map.of(
+							ArmorItem.Type.HELMET, 4,
+							ArmorItem.Type.CHESTPLATE, 8,
+							ArmorItem.Type.LEGGINGS, 6,
+							ArmorItem.Type.BOOTS, 4),
+					25,
+					SoundEvents.ARMOR_EQUIP_NETHERITE,
+					() -> Ingredient.of(Items.NETHERITE_INGOT),
+					List.of(new ArmorMaterial.Layer(
+							ResourceLocation.fromNamespaceAndPath(ArmorAddon.MOD_ID, "alloy_chain_lined"), "", false)),
+					5.0F,
+					0.1F));
+
 	public static void register(IEventBus modEventBus) {
 		ARMOR_MATERIALS.register(modEventBus);
 	}

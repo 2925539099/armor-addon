@@ -76,5 +76,21 @@
   "item.armor_addon.alloy_chain_helmet": "Alloy Chain Helmet",
   "item.armor_addon.alloy_chain_chestplate": "Alloy Chain Chestplate",
   "item.armor_addon.alloy_chain_leggings": "Alloy Chain Leggings",
-  "item.armor_addon.alloy_chain_boots": "Alloy Chain Boots"
+  "item.armor_addon.alloy_chain_boots": "Alloy Chain Boots",
+  "item.armor_addon.chain_lined_helmet": "Chain Lined Helmet",
+  "item.armor_addon.chain_lined_chestplate": "Chain Lined Chestplate",
+  "item.armor_addon.chain_lined_leggings": "Chain Lined Leggings",
+  "item.armor_addon.chain_lined_boots": "Chain Lined Boots",
+  "item.armor_addon.gold_chain_lined_helmet": "Gold Chain Lined Helmet",
+  "item.armor_addon.gold_chain_lined_chestplate": "Gold Chain Lined Chestplate",
+  "item.armor_addon.gold_chain_lined_leggings": "Gold Chain Lined Leggings",
+  "item.armor_addon.gold_chain_lined_boots": "Gold Chain Lined Boots",
+  "item.armor_addon.diamond_chain_lined_helmet": "Diamond Chain Lined Helmet",
+  "item.armor_addon.diamond_chain_lined_chestplate": "Diamond Chain Lined Chestplate",
+  "item.armor_addon.diamond_chain_lined_leggings": "Diamond Chain Lined Leggings",
+  "item.armor_addon.diamond_chain_lined_boots": "Diamond Chain Lined Boots",
+  "item.armor_addon.alloy_chain_lined_helmet": "Alloy Chain Lined Helmet",
+  "item.armor_addon.alloy_chain_lined_chestplate": "Alloy Chain Lined Chestplate",
+  "item.armor_addon.alloy_chain_lined_leggings": "Alloy Chain Lined Leggings",
+  "item.armor_addon.alloy_chain_lined_boots": "Alloy Chain Lined Boots"
 }

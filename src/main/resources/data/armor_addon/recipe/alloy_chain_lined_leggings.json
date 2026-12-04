@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "armor_addon:alloy_chain_leggings"
+    },
+    {
+      "item": "armor_addon:wool_leggings"
+    },
+    {
+      "item": "minecraft:chain"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "armor_addon:alloy_chain_lined_leggings"
+  }
+}

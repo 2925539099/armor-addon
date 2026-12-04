@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "armor_addon:alloy_chain_helmet"
+    },
+    {
+      "item": "armor_addon:wool_helmet"
+    },
+    {
+      "item": "minecraft:chain"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "armor_addon:alloy_chain_lined_helmet"
+  }
+}

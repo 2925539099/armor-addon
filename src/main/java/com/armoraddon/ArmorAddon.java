@@ -160,6 +160,27 @@ public final class ArmorAddon {
 			event.accept(ModItems.ALLOY_CHAIN_CHESTPLATE);
 			event.accept(ModItems.ALLOY_CHAIN_LEGGINGS);
 			event.accept(ModItems.ALLOY_CHAIN_BOOTS);
+
+			// ---- 锁链加衬系列（第四次更新）----
+			event.accept(ModItems.CHAIN_LINED_HELMET);
+			event.accept(ModItems.CHAIN_LINED_CHESTPLATE);
+			event.accept(ModItems.CHAIN_LINED_LEGGINGS);
+			event.accept(ModItems.CHAIN_LINED_BOOTS);
+
+			event.accept(ModItems.GOLD_CHAIN_LINED_HELMET);
+			event.accept(ModItems.GOLD_CHAIN_LINED_CHESTPLATE);
+			event.accept(ModItems.GOLD_CHAIN_LINED_LEGGINGS);
+			event.accept(ModItems.GOLD_CHAIN_LINED_BOOTS);
+
+			event.accept(ModItems.DIAMOND_CHAIN_LINED_HELMET);
+			event.accept(ModItems.DIAMOND_CHAIN_LINED_CHESTPLATE);
+			event.accept(ModItems.DIAMOND_CHAIN_LINED_LEGGINGS);
+			event.accept(ModItems.DIAMOND_CHAIN_LINED_BOOTS);
+
+			event.accept(ModItems.ALLOY_CHAIN_LINED_HELMET);
+			event.accept(ModItems.ALLOY_CHAIN_LINED_CHESTPLATE);
+			event.accept(ModItems.ALLOY_CHAIN_LINED_LEGGINGS);
+			event.accept(ModItems.ALLOY_CHAIN_LINED_BOOTS);
 		}
 	}
 }

@@ -372,6 +372,71 @@ public final class ModItems {
 			registerPiglinNeutralFireResistantArmor("alloy_chain_boots", ModArmorMaterials.ALLOY_CHAIN,
 					ArmorItem.Type.BOOTS, 481);
 
+	// ============================================================
+	//  第四次更新：锁链加衬系列
+	//
+	//  在锁链盔甲里再加一层羊毛内衬。数值与对应的内衬甲完全一致，
+	//  区别只在获取途径与外观 —— 锁链甲当基底，比直接用原版盔甲便宜。
+	//
+	//  合成（无序）：对应锁链盔甲 + 羊毛盔甲 + 1 个锁链
+	// ============================================================
+
+	// ---- 锁链加衬（= 铁制内衬，耐久 198/288/270/234）----
+	public static final DeferredItem<Item> CHAIN_LINED_HELMET =
+			registerArmorWithDurability("chain_lined_helmet", ModArmorMaterials.CHAIN_LINED,
+					ArmorItem.Type.HELMET, 198);
+	public static final DeferredItem<Item> CHAIN_LINED_CHESTPLATE =
+			registerArmorWithDurability("chain_lined_chestplate", ModArmorMaterials.CHAIN_LINED,
+					ArmorItem.Type.CHESTPLATE, 288);
+	public static final DeferredItem<Item> CHAIN_LINED_LEGGINGS =
+			registerArmorWithDurability("chain_lined_leggings", ModArmorMaterials.CHAIN_LINED,
+					ArmorItem.Type.LEGGINGS, 270);
+	public static final DeferredItem<Item> CHAIN_LINED_BOOTS =
+			registerArmorWithDurability("chain_lined_boots", ModArmorMaterials.CHAIN_LINED,
+					ArmorItem.Type.BOOTS, 234);
+
+	// ---- 金锁链加衬（= 金制内衬，耐久 92/134/126/109，猪灵中立）----
+	public static final DeferredItem<Item> GOLD_CHAIN_LINED_HELMET =
+			registerPiglinNeutralArmor("gold_chain_lined_helmet", ModArmorMaterials.GOLD_CHAIN_LINED,
+					ArmorItem.Type.HELMET, 92);
+	public static final DeferredItem<Item> GOLD_CHAIN_LINED_CHESTPLATE =
+			registerPiglinNeutralArmor("gold_chain_lined_chestplate", ModArmorMaterials.GOLD_CHAIN_LINED,
+					ArmorItem.Type.CHESTPLATE, 134);
+	public static final DeferredItem<Item> GOLD_CHAIN_LINED_LEGGINGS =
+			registerPiglinNeutralArmor("gold_chain_lined_leggings", ModArmorMaterials.GOLD_CHAIN_LINED,
+					ArmorItem.Type.LEGGINGS, 126);
+	public static final DeferredItem<Item> GOLD_CHAIN_LINED_BOOTS =
+			registerPiglinNeutralArmor("gold_chain_lined_boots", ModArmorMaterials.GOLD_CHAIN_LINED,
+					ArmorItem.Type.BOOTS, 109);
+
+	// ---- 钻石锁链加衬（= 钻石内衬，耐久 435/633/594/514）----
+	public static final DeferredItem<Item> DIAMOND_CHAIN_LINED_HELMET =
+			registerArmorWithDurability("diamond_chain_lined_helmet", ModArmorMaterials.DIAMOND_CHAIN_LINED,
+					ArmorItem.Type.HELMET, 435);
+	public static final DeferredItem<Item> DIAMOND_CHAIN_LINED_CHESTPLATE =
+			registerArmorWithDurability("diamond_chain_lined_chestplate", ModArmorMaterials.DIAMOND_CHAIN_LINED,
+					ArmorItem.Type.CHESTPLATE, 633);
+	public static final DeferredItem<Item> DIAMOND_CHAIN_LINED_LEGGINGS =
+			registerArmorWithDurability("diamond_chain_lined_leggings", ModArmorMaterials.DIAMOND_CHAIN_LINED,
+					ArmorItem.Type.LEGGINGS, 594);
+	public static final DeferredItem<Item> DIAMOND_CHAIN_LINED_BOOTS =
+			registerArmorWithDurability("diamond_chain_lined_boots", ModArmorMaterials.DIAMOND_CHAIN_LINED,
+					ArmorItem.Type.BOOTS, 514);
+
+	// ---- 合金锁链加衬（= 合金内衬，耐久 488/710/666/577，猪灵中立 + 抗火）----
+	public static final DeferredItem<Item> ALLOY_CHAIN_LINED_HELMET =
+			registerPiglinNeutralFireResistantArmor("alloy_chain_lined_helmet", ModArmorMaterials.ALLOY_CHAIN_LINED,
+					ArmorItem.Type.HELMET, 488);
+	public static final DeferredItem<Item> ALLOY_CHAIN_LINED_CHESTPLATE =
+			registerPiglinNeutralFireResistantArmor("alloy_chain_lined_chestplate", ModArmorMaterials.ALLOY_CHAIN_LINED,
+					ArmorItem.Type.CHESTPLATE, 710);
+	public static final DeferredItem<Item> ALLOY_CHAIN_LINED_LEGGINGS =
+			registerPiglinNeutralFireResistantArmor("alloy_chain_lined_leggings", ModArmorMaterials.ALLOY_CHAIN_LINED,
+					ArmorItem.Type.LEGGINGS, 666);
+	public static final DeferredItem<Item> ALLOY_CHAIN_LINED_BOOTS =
+			registerPiglinNeutralFireResistantArmor("alloy_chain_lined_boots", ModArmorMaterials.ALLOY_CHAIN_LINED,
+					ArmorItem.Type.BOOTS, 577);
+
 	private ModItems() {
 	}
 
