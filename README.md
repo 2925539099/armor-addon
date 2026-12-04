@@ -10,7 +10,8 @@ Minecraft **1.21.1** / **NeoForge** 模组，新增**二十一套共 84 件**可
 
 | 版本 | 大小 | 内容 |
 | --- | --- | --- |
-| **[1.5.0](https://github.com/2925539099/armor-addon/releases/tag/v1.5.0)**（最新） | 212.6 KB | **锁链加衬系列**：四套 16 件盔甲 |
+| **[1.5.1](https://github.com/2925539099/armor-addon/releases/tag/v1.5.1)**（最新） | 214.5 KB | 加衬靴子可走细雪 + 加衬系列继承音波抗性 |
+| [1.5.0](https://github.com/2925539099/armor-addon/releases/tag/v1.5.0) | 212.6 KB | **锁链加衬系列**：四套 16 件盔甲 |
 | [1.4.0](https://github.com/2925539099/armor-addon/releases/tag/v1.4.0) | 179.6 KB | **锁链系列**：三套 12 件盔甲 + 原版链甲配方 + 9 种材料与液体 |
 | [1.3.4](https://github.com/2925539099/armor-addon/releases/tag/v1.3.4) | 147.8 KB | 移除合金超重型甲的锻造台捷径，只保留工作台路线 |
 | [1.3.3](https://github.com/2925539099/armor-addon/releases/tag/v1.3.3) | 149.2 KB | 重量惩罚改为写在物品属性上，悬停可见 |
