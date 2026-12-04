@@ -5,6 +5,26 @@
 格式依据 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号遵循语义化版本 `主.次.修正`。
 
+## [1.5.1]
+
+### 新增
+
+- **锁链加衬的四件靴子能在细雪上行走。** 与皮革靴子一样踩在细雪上不会陷下去。
+  实现是覆写 NeoForge 的 `IItemExtension#canWalkOnPowderedSnow` ——
+  它的默认实现只认原版皮革靴子，覆写后即可生效；
+  `PowderSnowBlock` 判断能否站立时检查的就是脚上那格物品的这个方法。
+
+  只对靴子生效：头盔、胸甲、护腿不覆写成 true，避免整套都变成雪地靴。
+
+### 修复
+
+- **锁链加衬系列现在继承羊毛系的音波抗性。** 1.5.0 漏了这一步 ——
+  `SonicResistEvents` 的白名单里只有羊毛系九套和超重型甲四套，
+  加衬四套不在其中，导致穿了等于没有减免。
+
+  加衬甲是「锁链甲 + 羊毛内衬」，含羊毛，理应继承。现已加入白名单，
+  每件减 1 点、穿满四件减 4 点，与内衬甲、重型甲同级。
+
 ## [1.5.0]
 
 ### 新增
@@ -502,6 +522,7 @@
 - 装备外观由 `textures/models/armor/<材质名>_layer_1.png` / `_layer_2.png` 提供。
 - 内衬甲系列为单一固定材质，**不支持染色**。
 
+[1.5.1]: https://github.com/2925539099/armor-addon/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/2925539099/armor-addon/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/2925539099/armor-addon/compare/v1.3.4...v1.4.0
 [1.3.4]: https://github.com/2925539099/armor-addon/compare/v1.3.3...v1.3.4

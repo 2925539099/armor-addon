@@ -27,7 +27,7 @@ import java.util.List;
  * {@code minecraft:sonic_boom}（坚守者的音波）。往标签里追加条目即可扩展。</p>
  */
 public final class SonicResistEvents {
-	/** 羊毛系的九个材质。木制盔甲不在这里。 */
+	/** 羊毛系的九个材质，加上锁链加衬系列。木制盔甲不在这里。 */
 	private static final List<Holder<ArmorMaterial>> WOOL_LINE = List.of(
 			ModArmorMaterials.WOOL,
 			ModArmorMaterials.IRON_LINING,
@@ -37,7 +37,12 @@ public final class SonicResistEvents {
 			ModArmorMaterials.IRON_HEAVY,
 			ModArmorMaterials.GOLD_HEAVY,
 			ModArmorMaterials.DIAMOND_HEAVY,
-			ModArmorMaterials.ALLOY_HEAVY);
+			ModArmorMaterials.ALLOY_HEAVY,
+			// 锁链加衬系列：锁链甲 + 羊毛内衬，含羊毛，所以继承音波抗性。
+			ModArmorMaterials.CHAIN_LINED,
+			ModArmorMaterials.GOLD_CHAIN_LINED,
+			ModArmorMaterials.DIAMOND_CHAIN_LINED,
+			ModArmorMaterials.ALLOY_CHAIN_LINED);
 
 	/** 超重型甲的四个材质。它们也属于羊毛系，但减免翻倍。 */
 	private static final List<Holder<ArmorMaterial>> ULTRA_HEAVY = List.of(

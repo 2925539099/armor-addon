@@ -392,7 +392,7 @@ public final class ModItems {
 			registerArmorWithDurability("chain_lined_leggings", ModArmorMaterials.CHAIN_LINED,
 					ArmorItem.Type.LEGGINGS, 270);
 	public static final DeferredItem<Item> CHAIN_LINED_BOOTS =
-			registerArmorWithDurability("chain_lined_boots", ModArmorMaterials.CHAIN_LINED,
+			registerSnowWalkArmor("chain_lined_boots", ModArmorMaterials.CHAIN_LINED,
 					ArmorItem.Type.BOOTS, 234);
 
 	// ---- 金锁链加衬（= 金制内衬，耐久 92/134/126/109，猪灵中立）----
@@ -406,7 +406,7 @@ public final class ModItems {
 			registerPiglinNeutralArmor("gold_chain_lined_leggings", ModArmorMaterials.GOLD_CHAIN_LINED,
 					ArmorItem.Type.LEGGINGS, 126);
 	public static final DeferredItem<Item> GOLD_CHAIN_LINED_BOOTS =
-			registerPiglinNeutralArmor("gold_chain_lined_boots", ModArmorMaterials.GOLD_CHAIN_LINED,
+			registerPiglinNeutralSnowWalkArmor("gold_chain_lined_boots", ModArmorMaterials.GOLD_CHAIN_LINED,
 					ArmorItem.Type.BOOTS, 109);
 
 	// ---- 钻石锁链加衬（= 钻石内衬，耐久 435/633/594/514）----
@@ -420,7 +420,7 @@ public final class ModItems {
 			registerArmorWithDurability("diamond_chain_lined_leggings", ModArmorMaterials.DIAMOND_CHAIN_LINED,
 					ArmorItem.Type.LEGGINGS, 594);
 	public static final DeferredItem<Item> DIAMOND_CHAIN_LINED_BOOTS =
-			registerArmorWithDurability("diamond_chain_lined_boots", ModArmorMaterials.DIAMOND_CHAIN_LINED,
+			registerSnowWalkArmor("diamond_chain_lined_boots", ModArmorMaterials.DIAMOND_CHAIN_LINED,
 					ArmorItem.Type.BOOTS, 514);
 
 	// ---- 合金锁链加衬（= 合金内衬，耐久 488/710/666/577，猪灵中立 + 抗火）----
@@ -434,10 +434,38 @@ public final class ModItems {
 			registerPiglinNeutralFireResistantArmor("alloy_chain_lined_leggings", ModArmorMaterials.ALLOY_CHAIN_LINED,
 					ArmorItem.Type.LEGGINGS, 666);
 	public static final DeferredItem<Item> ALLOY_CHAIN_LINED_BOOTS =
-			registerPiglinNeutralFireResistantArmor("alloy_chain_lined_boots", ModArmorMaterials.ALLOY_CHAIN_LINED,
+			registerPiglinNeutralFireResistantSnowWalkArmor("alloy_chain_lined_boots", ModArmorMaterials.ALLOY_CHAIN_LINED,
 					ArmorItem.Type.BOOTS, 577);
 
 	private ModItems() {
+	}
+
+	/** 带细雪行走的盔甲（铁 / 钻石档用）。 */
+	private static DeferredItem<Item> registerSnowWalkArmor(String name, Holder<ArmorMaterial> material,
+															ArmorItem.Type type, int durability) {
+		return ITEMS.register(name, () -> new SnowWalkArmorItem(
+				material,
+				type,
+				new Item.Properties().durability(durability)));
+	}
+
+	/** 带细雪行走 + 猪灵中立的盔甲（金档用）。 */
+	private static DeferredItem<Item> registerPiglinNeutralSnowWalkArmor(String name,
+																		 Holder<ArmorMaterial> material,
+																		 ArmorItem.Type type, int durability) {
+		return ITEMS.register(name, () -> new PiglinNeutralSnowWalkArmorItem(
+				material,
+				type,
+				new Item.Properties().durability(durability)));
+	}
+
+	/** 带细雪行走 + 猪灵中立 + 抗火的盔甲（合金档用）。 */
+	private static DeferredItem<Item> registerPiglinNeutralFireResistantSnowWalkArmor(
+			String name, Holder<ArmorMaterial> material, ArmorItem.Type type, int durability) {
+		return ITEMS.register(name, () -> new PiglinNeutralSnowWalkArmorItem(
+				material,
+				type,
+				new Item.Properties().fireResistant().durability(durability)));
 	}
 
 	public static void register(IEventBus modEventBus) {
